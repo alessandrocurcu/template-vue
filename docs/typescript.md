@@ -1,4 +1,5 @@
 ## Naming conventions
+
 - Use camelCase for variables and parameters
 - Use human-readable names like `userName` or `shoppingCart,` make them descriptive and concise. Examples of bad names are `data` and `value`.
 - Don't repeat object context in property names. Instead of `employee.employeeName`, use `employee.name`
@@ -16,6 +17,7 @@
 - **Avoid overly long names**: aim for a balance between clarity and conciseness
 
 ## General Rules
+
 - Always use ES modules syntax, not CommonJS.
 - Prefer `interface extends` over `type` with `&` (intersection) for extending types where appropriate.
 - Prefer the `readonly T[]` syntax over `ReadonlyArray<T>` for readonly arrays.
